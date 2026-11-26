@@ -26,7 +26,7 @@ Selera Malaysia is a Malaysian food ordering website designed to introduce and s
 | Team Member | Student ID | Task / Contribution |
 |---|---|---|
 | DIANDRA JULIETTA | 25100963 | Develop JavaScript |
-| Member 2 | Student ID | Task |
+| SUFI | 26101016 | CSS Styling |
 | Member 3 | Student ID | Task |
 | Member 4 | Student ID | Task |
 
